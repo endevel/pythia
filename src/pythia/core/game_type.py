@@ -3,6 +3,7 @@ from enum import Enum
 from pythia.core.board_size import BoardSize
 from pythia.core.rules import Rules
 
+
 class GameType(Enum):
     BRAZILIAN = (0,)
     INTERNATIONAL = (1,)

@@ -48,8 +48,8 @@ PDN-файл состоит из партий. Каждая партия — б�
 
 ```python
 parser = PdnParser(
-    rules=Rules.INTERNATIONAL,   # правила варианта игры
-    board_size=None,             # по умолчанию BIG (10×10) или STANDARD (8×8)
+    rules=Rules.INTERNATIONAL,  # правила варианта игры
+    board_size=None,  # по умолчанию BIG (10×10) или STANDARD (8×8)
 )
 ```
 
@@ -93,6 +93,7 @@ ProgressCallback = Callable[[int, int], None]  # (обработано, всег
 def on_progress(done: int, total: int) -> None:
     percent = done * 100 // total if total else 100
     print(f"\r{done}/{total} ({percent}%)", end="", flush=True)
+
 
 games = parser.parse_file("huge.pdn", progress=on_progress)
 ```

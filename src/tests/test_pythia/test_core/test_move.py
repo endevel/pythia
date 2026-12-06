@@ -21,9 +21,7 @@ def make_move(
             (board.ndx_of_number(number), SquareState.BLACK_MAN)
             for number in taken_numbers
         ],
-        path=tuple(
-            board.ndx_of_number(number) for number in (path_numbers or ())
-        ),
+        path=tuple(board.ndx_of_number(number) for number in (path_numbers or ())),
     )
 
 
